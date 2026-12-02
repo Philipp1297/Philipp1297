@@ -34,17 +34,17 @@ Wakatime Codestats Weekly Recap:
 <!--START_SECTION:wakaweekly-->
 
 ```txt
-From: 22 November 2026 - To: 29 November 2026
+From: 23 November 2026 - To: 30 November 2026
 
-Total Time: 22 hrs 11 mins
+Total Time: 19 hrs 33 mins
 
-Python         11 hrs 36 mins        >>>>>>>>>>>>>------------   52.32 %
-Markdown       6 hrs 48 mins         >>>>>>>>-----------------   30.64 %
-YAML           1 hr 31 mins          >>-----------------------   06.87 %
-Docker         29 mins               >------------------------   02.19 %
-JavaScript     28 mins               >------------------------   02.15 %
-SQL            27 mins               >------------------------   02.08 %
-CSS            23 mins               -------------------------   01.78 %
+Python       11 hrs 46 mins        >>>>>>>>>>>>>>>----------   60.18 %
+Markdown     6 hrs 5 mins          >>>>>>>>-----------------   31.10 %
+JavaScript   46 mins               >------------------------   03.95 %
+YAML         39 mins               >------------------------   03.33 %
+Text         6 mins                -------------------------   00.59 %
+TypeScript   5 mins                -------------------------   00.43 %
+SQL          3 mins                -------------------------   00.26 %
 ```
 
 <!--END_SECTION:wakaweekly-->
